@@ -1,0 +1,9 @@
+# Core Web & ASGI (single-process, no Redis required)
+Django>=5.1,<6.0
+djangorestframework>=3.15,<4.0
+django-cors-headers>=4.4,<5.0
+channels>=4.1,<5.0
+daphne>=4.1,<5.0
+
+# Packet capture & dissection
+scapy>=2.6,<3.0
